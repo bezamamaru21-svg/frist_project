@@ -28,7 +28,7 @@ alt="imge define">
          lili</i></p>
          <table border="1"> 
             <tr> 
-                <th>name</th>
+                <th >name</th>
                 <th>age</th>
             </tr>
             <tr>
@@ -43,10 +43,17 @@ alt="imge define">
             </tr>
          </table>
          <form>
-            <input placeholder="name" name="name" />
+            <input placeholder="name" name="name" id="name" />
             <button type="submit" >change</button>
          </form>
          <script>
+            const form = document.querySelector('form');
+            form.addEventListener('submit', function(event) {
+                event.preventDefault(); // Prevent the default form submission behavior
+                let nameInput = document.getElementById('name');
+                
+                alert('Hello, ' + nameInput.value + '!');
+            });
 
          </script>
 </body>
